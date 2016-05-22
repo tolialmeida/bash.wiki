@@ -14,3 +14,12 @@
 1. make fichero.sh you can do it: cd $HOME && touch script.sh && chmod +x script.sh (place, file, change permit)
 2. open script.sh and write #!/bin/bash (enter) and now write setences....finaly last line: exit
 
+for example
+* #!/bin/bash
+* #echo "hola caracola" > /home/toli/test.out
+* mergehex -m s130_nrf51_2.0.0_softdevice.hex $1 -o salida
+* nrfjprog --recover -f NRF51
+* nrfjprog --program salida --verify --chiperase -f NRF51
+* nrfjprog --rbp ALL -f NRF51
+* nrfjprog -r -f NRF51
+* exit 
