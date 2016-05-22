@@ -16,7 +16,7 @@
 
 for example
 * #!/bin/bash
-* #echo "hola caracola" > /home/toli/test.out
+* # now # = comment echo "hola caracola" > /home/toli/test.out
 * mergehex -m s130_nrf51_2.0.0_softdevice.hex $1 -o salida
 * nrfjprog --recover -f NRF51
 * nrfjprog --program salida --verify --chiperase -f NRF51
