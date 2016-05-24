@@ -11,7 +11,7 @@
 - fdisk -l: montados y sin montar.
 
 ## tcpdump
-Capturar paquetes:
+Capturar paquetes: como root o sudo, 
 
 * tcpdump -i "enp1s0(interfaz de conexión)" -nn -vvv -XX -U -w "ficherosalidaguardar.pcap"  host  "ip a analizar"
 * tcpdump -r ficheroleer.pcap -nn -vvv -XX | less  ----> visualiza por página el fichero captura
@@ -19,6 +19,7 @@ Capturar paquetes:
 ## Crear script
 1. make fichero.sh you can do it: cd $HOME && touch script.sh && chmod +x script.sh (place, file, change permit)
 2. open script.sh and write #!/bin/bash (enter) and now write setences....finaly last line: exit
+3. you should change script chmod 775 or 777 fichero.sh
 
 for example
 * #!/bin/bash
