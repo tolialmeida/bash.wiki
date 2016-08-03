@@ -3,6 +3,7 @@
 - tail -f ubicación tomcat/logs/catalina.out | grep loquequieres ver
 - tail -f /var/log/messages    (para ver los logs)
 - Renombrar: mv name1 name2
+- Buscar: first like su updatedb, then locate -b name
 
 ## discos duros
 - mount /dev/sdf1 /mnt/disco ; la ubicación y destino, porque para montarla se debe hacer a través de carpeta, esta carpeta simboliza sdf1 por lo que cualquier modificacion realmente lo estás haciendo ahí
