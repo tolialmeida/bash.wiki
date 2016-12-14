@@ -4,7 +4,7 @@
 - tail -f /var/log/messages    (para ver los logs)
 - Renombrar: mv name1 name2
 - Buscar: first su updatedb, then like user locate -b name
-### PATH
+## PATH
 - export PATH:$PATH:/home/... where update environment variable PATH, $PATH = all content from PATH, : = plus /...new paths add. 
 - If you want keep path--> put it into a .bashrc file in your home (There are other places where you can put it).
 
