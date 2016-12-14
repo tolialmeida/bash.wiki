@@ -4,6 +4,9 @@
 - tail -f /var/log/messages    (para ver los logs)
 - Renombrar: mv name1 name2
 - Buscar: first su updatedb, then like user locate -b name
+### PATH
+- export PATH:$PATH:/home/... where update environment variable PATH, $PATH = all content from PATH, : = plus /...new paths add. 
+- If you want keep path--> put it into a .bashrc file in your home (There are other places where you can put it).
 
 ## discos duros
 - mount /dev/sdf1 /mnt/disco ; la ubicación y destino, porque para montarla se debe hacer a través de carpeta, esta carpeta simboliza sdf1 por lo que cualquier modificacion realmente lo estás haciendo ahí
